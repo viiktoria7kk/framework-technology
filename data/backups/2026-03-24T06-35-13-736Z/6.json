@@ -1,0 +1,12 @@
+{
+  "id": 6,
+  "name": "Task B",
+  "course": 1,
+  "grades": [
+    3,
+    4,
+    5
+  ],
+  "dueDate": "2026-04-20",
+  "image": null
+}
