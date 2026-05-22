@@ -1,0 +1,20 @@
+{
+  "expiresAt": 1776230662100,
+  "data": [
+    {
+      "id": "1",
+      "name": "Computer Science",
+      "credits": 240
+    },
+    {
+      "id": "2",
+      "name": "Software Engineering",
+      "credits": 240
+    },
+    {
+      "id": "3",
+      "name": "Cybersecurity",
+      "credits": 240
+    }
+  ]
+}
