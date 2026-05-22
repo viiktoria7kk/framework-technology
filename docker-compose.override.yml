@@ -1,0 +1,21 @@
+services:
+  app:
+    build:
+      context: .
+      target: development
+    environment:
+      NODE_ENV: development
+      CORS_ORIGIN: "*"
+      JWT_SECRET: ${JWT_SECRET:-dev-secret-key-at-least-32-characters-long}
+    volumes:
+      - .:/app
+      - /app/node_modules
+    restart: "no"
+
+  mysql:
+    ports:
+      - "${MYSQL_EXPOSE_PORT:-3307}:3306"
+
+  redis:
+    ports:
+      - "${REDIS_EXPOSE_PORT:-6380}:6379"

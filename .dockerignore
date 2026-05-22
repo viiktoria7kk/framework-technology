@@ -1,0 +1,32 @@
+node_modules
+npm-debug.log*
+
+# Test files
+tests/
+vitest.config.js
+coverage/
+.env.test
+
+# Dev tools
+.eslintrc*
+.eslintignore
+.prettierrc*
+.prettierignore
+eslint.config.*
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Git
+.git
+.gitignore
+
+# Misc
+*.md
+data/backups/
+uploads/
+*.log
+.DS_Store
+Thumbs.db
