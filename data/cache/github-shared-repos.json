@@ -1,0 +1,72 @@
+{
+  "entries": {
+    "v2:fastify/fastify": {
+      "expiresAt": 1777113642028,
+      "data": {
+        "repo": "fastify/fastify",
+        "totalContributors": 435,
+        "items": [
+          {
+            "fullName": "nodejs/node",
+            "htmlUrl": "https://github.com/nodejs/node",
+            "sharedContributors": 28
+          },
+          {
+            "fullName": "axios/axios",
+            "htmlUrl": "https://github.com/axios/axios",
+            "sharedContributors": 10
+          },
+          {
+            "fullName": "facebook/react",
+            "htmlUrl": "https://github.com/facebook/react",
+            "sharedContributors": 6
+          },
+          {
+            "fullName": "Chalarangelo/30-seconds-of-code",
+            "htmlUrl": "https://github.com/Chalarangelo/30-seconds-of-code",
+            "sharedContributors": 6
+          },
+          {
+            "fullName": "airbnb/javascript",
+            "htmlUrl": "https://github.com/airbnb/javascript",
+            "sharedContributors": 5
+          }
+        ]
+      }
+    },
+    "v1:fastify/fastify": {
+      "expiresAt": 1777192181652,
+      "data": {
+        "repo": "fastify/fastify",
+        "totalContributors": 435,
+        "items": [
+          {
+            "fullName": "nodejs/node",
+            "htmlUrl": "https://github.com/nodejs/node",
+            "sharedContributors": 28
+          },
+          {
+            "fullName": "axios/axios",
+            "htmlUrl": "https://github.com/axios/axios",
+            "sharedContributors": 10
+          },
+          {
+            "fullName": "facebook/react",
+            "htmlUrl": "https://github.com/facebook/react",
+            "sharedContributors": 6
+          },
+          {
+            "fullName": "Chalarangelo/30-seconds-of-code",
+            "htmlUrl": "https://github.com/Chalarangelo/30-seconds-of-code",
+            "sharedContributors": 6
+          },
+          {
+            "fullName": "airbnb/javascript",
+            "htmlUrl": "https://github.com/airbnb/javascript",
+            "sharedContributors": 5
+          }
+        ]
+      }
+    }
+  }
+}
