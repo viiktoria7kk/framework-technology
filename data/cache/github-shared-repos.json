@@ -1,0 +1,106 @@
+{
+  "entries": {
+    "v2:fastify/fastify": {
+      "expiresAt": 1776234176770,
+      "data": {
+        "repo": "fastify/fastify",
+        "totalContributors": 434,
+        "items": [
+          {
+            "fullName": "nodejs/node",
+            "htmlUrl": "https://github.com/nodejs/node",
+            "sharedContributors": 27
+          },
+          {
+            "fullName": "axios/axios",
+            "htmlUrl": "https://github.com/axios/axios",
+            "sharedContributors": 10
+          },
+          {
+            "fullName": "facebook/react",
+            "htmlUrl": "https://github.com/facebook/react",
+            "sharedContributors": 6
+          },
+          {
+            "fullName": "Chalarangelo/30-seconds-of-code",
+            "htmlUrl": "https://github.com/Chalarangelo/30-seconds-of-code",
+            "sharedContributors": 6
+          },
+          {
+            "fullName": "airbnb/javascript",
+            "htmlUrl": "https://github.com/airbnb/javascript",
+            "sharedContributors": 5
+          }
+        ]
+      }
+    },
+    "v1:fastify/fastify": {
+      "expiresAt": 1777050972184,
+      "data": {
+        "repo": "fastify/fastify",
+        "totalContributors": 435,
+        "items": [
+          {
+            "fullName": "nodejs/node",
+            "htmlUrl": "https://github.com/nodejs/node",
+            "sharedContributors": 28
+          },
+          {
+            "fullName": "axios/axios",
+            "htmlUrl": "https://github.com/axios/axios",
+            "sharedContributors": 10
+          },
+          {
+            "fullName": "facebook/react",
+            "htmlUrl": "https://github.com/facebook/react",
+            "sharedContributors": 6
+          },
+          {
+            "fullName": "Chalarangelo/30-seconds-of-code",
+            "htmlUrl": "https://github.com/Chalarangelo/30-seconds-of-code",
+            "sharedContributors": 6
+          },
+          {
+            "fullName": "airbnb/javascript",
+            "htmlUrl": "https://github.com/airbnb/javascript",
+            "sharedContributors": 5
+          }
+        ]
+      }
+    },
+    "v1:fastify/point-of-view": {
+      "expiresAt": 1777050992527,
+      "data": {
+        "repo": "fastify/point-of-view",
+        "totalContributors": 84,
+        "items": [
+          {
+            "fullName": "nodejs/node",
+            "htmlUrl": "https://github.com/nodejs/node",
+            "sharedContributors": 6
+          },
+          {
+            "fullName": "axios/axios",
+            "htmlUrl": "https://github.com/axios/axios",
+            "sharedContributors": 3
+          },
+          {
+            "fullName": "vercel/next.js",
+            "htmlUrl": "https://github.com/vercel/next.js",
+            "sharedContributors": 2
+          },
+          {
+            "fullName": "Chalarangelo/30-seconds-of-code",
+            "htmlUrl": "https://github.com/Chalarangelo/30-seconds-of-code",
+            "sharedContributors": 2
+          },
+          {
+            "fullName": "facebook/create-react-app",
+            "htmlUrl": "https://github.com/facebook/create-react-app",
+            "sharedContributors": 2
+          }
+        ]
+      }
+    }
+  }
+}
